@@ -14,27 +14,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const topics = [
     {
-      title: 'Informative Material',
+      title: 'Workshop Material',
       files: [
-        'Cement_Integrity-R_Aboud_Ouronova.pptx',
-        'Cement_Integrity.pdf',
-        'Consult_Material_Aboud.pdf',
-        'Digitization.pdf',
-        'Flyer-New_Project.pdf',
-        'TECH_DAY.pdf',
-        'Wellnova_Solutions.pdf',
+        'Webinar_Schedule.pdf',
+        'Hands_On_Digitization-File_ cbl_CBT_5D.JPG.pdf',
+        'Hands_On_Digitization-File_ SRB-I5_PE005866.TIF.pdf',
       ],
     },
     {
-      title: 'Hands-on Files ',
+      title: 'Know more about the software ',
       files: [
-        'Logging_Data_9OGX44HP.DLIS',
-        '2nd_Opinion_9OGX44HP.csv',
-        'CBL_USIT_Logs.pdf',
-        'Completion_9OGX44HP.PDF',
-        'Mud_Log_9OGX44HP.pdf',
-        'Passo_a_passo-PT_2.pdf',
-        'Step_by_step-EN_3.pdf',
+        'Cement_Integrity-Solution_(Updated).pdf',
+        'Digitization-Solution_(Updated).pdf',
+        'Wellnova_solutions_overview.pdf',
       ],
     },
   ];
