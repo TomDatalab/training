@@ -19,6 +19,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Webinar_Schedule.pdf',
         'Hands_On_Digitization-File_ cbl_CBT_5D.JPG.pdf',
         'Hands_On_Digitization-File_ SRB-I5_PE005866.TIF.pdf',
+        'cbl_CBT-5D.JPG',
+        'SRB-I5_PE005866.TIF',
       ],
     },
     {
